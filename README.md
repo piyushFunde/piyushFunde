@@ -3,14 +3,14 @@
 </div>
 
 <div align="center" style="margin-top: 12px;">
-  <h1 style="margin: 0; font-size: 2.4rem; font-weight: 700; color: #f2f3f5;">Hi, I'm Piyush 👋</h1>
+  <h1 style="margin: 0; font-size: 2.4rem; font-weight: 700; color: #f2f3f5;">Hi, I'm Piyush...</h1>
 </div>
 
 <div align="center" style="margin-top: 10px;">
   <h3 style="margin: 0; font-size: 2.1rem; font-weight: 700; color: #f2f3f5;">Full Stack  Developer</h3>
   <p style="margin: 8px 0 0 0; font-size: 1.05rem; line-height: 1.7; color: #e7ebf0;">
-    <span style="font-size: 1.25rem;">⚙️</span> I build modern, high-performance web applications.
-    <span style="font-size: 1.25rem;">🌐</span> Portfolio: <a href="https://piyushfunde-dev.vercel.app/" style="color: #4aa3ff; text-decoration: none;">piyushfunde.site</a>
+    <span style="font-size: 1.25rem;"></span> I build modern, high-performance web applications.
+    <span style="font-size: 1.25rem;"></span> Portfolio: <a href="https://piyushfunde-dev.vercel.app/" style="color: #4aa3ff; text-decoration: none;">piyushfunde.site</a>
   </p>
   <div align="center" style="margin-top: 14px;">
     <img src="https://komarev.com/ghpvc/?username=piyushFunde&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
