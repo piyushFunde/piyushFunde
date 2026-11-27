@@ -34,8 +34,8 @@
   <div style="width: 100%; max-width: 880px; height: 1px; background: rgba(255,255,255,0.18);"></div>
 </div>
 
-<div align="center" style="margin-top: 8px;">
-  <img src="https://streak-stats.demolab.com?user=piyushFunde&theme=dark&hide_border=true&background=0D1117&ring=FF8C1A&fire=FF8C1A&currStreakLabel=FF8C1A" alt="GitHub Streak Stats" />
+<<div align="center" style="margin-top: 8px;">
+  <img src="https://streak-stats.demolab.com?user=piyushFunde&timezone=Asia/Kolkata&theme=dark&hide_border=true&background=0D1117&ring=FF8C1A&fire=FF8C1A&currStreakLabel=FF8C1A" alt="GitHub Streak Stats" />
 </div>
 
 <div align="center" style="margin-top: 26px;">
